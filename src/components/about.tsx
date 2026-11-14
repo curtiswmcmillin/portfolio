@@ -140,7 +140,7 @@ export function About() {
           <Button
             variant="outline"
             size="lg"
-            render={<a href="https://drive.google.com/file/d/1dxfc-a0bEvnicIxFUTa2y4T0wx6mtkYs/view?usp=sharing" target="_blank" rel="noopener noreferrer" />}
+            render={<a href="https://drive.google.com/file/d/12ezno__-a7-L7lg2IU-unUzmKMoOMAhN/view?usp=sharing" target="_blank" rel="noopener noreferrer" />}
           >
             <ExternalLink className="size-4" data-icon="inline-start" />
             View Resume
