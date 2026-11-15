@@ -13,11 +13,22 @@ export function Hero() {
           Curtis McMillin
         </h1>
         <p className="text-xl text-muted-foreground sm:text-2xl">
-          Senior Software Engineer
+          Senior Full-Stack Software Engineer
+        </p>
+        <p className="mx-auto max-w-xl font-mono text-sm text-muted-foreground">
+          .NET · Angular · React · Azure · AWS · AI Integration
         </p>
         <p className="mx-auto max-w-xl text-base text-muted-foreground/80">
-          Building full-stack applications with AI integration — web, cloud,
-          and native iOS — from proof of concept to production.
+          30+ years building and running production systems end to end —
+          from enterprise platforms and live sports scoring to AI-powered
+          web and native iOS apps.
+        </p>
+        <p className="mx-auto max-w-xl text-sm font-medium">
+          <span
+            className="mr-2 inline-block size-2 rounded-full bg-emerald-500 align-middle"
+            aria-hidden="true"
+          />
+          Available now for remote C2C contract or full-time roles
         </p>
 
         <div className="flex items-center justify-center gap-3 pt-2">
@@ -63,13 +74,16 @@ export function Hero() {
           </Button>
         </div>
 
-        <div className="pt-4">
+        <div className="flex flex-wrap items-center justify-center gap-3 pt-4">
           <Button
-            variant="outline"
             size="lg"
-            render={<a href="#projects" />}
+            render={<a href="mailto:curtis@cloud-first-consulting.com" />}
           >
-            View Projects
+            <Mail className="size-4" data-icon="inline-start" />
+            Get in touch
+          </Button>
+          <Button variant="outline" size="lg" render={<a href="#work" />}>
+            Selected Work
             <ChevronDown className="size-4" data-icon="inline-end" />
           </Button>
         </div>

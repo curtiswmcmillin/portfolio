@@ -6,10 +6,10 @@ export function Projects() {
     <section id="projects" className="scroll-mt-16 px-6 py-24">
       <div className="mx-auto max-w-4xl space-y-10">
         <div className="animate-on-scroll text-center">
-          <h2 className="text-3xl font-bold tracking-tight">Projects</h2>
+          <h2 className="text-3xl font-bold tracking-tight">Products</h2>
           <p className="mt-2 text-muted-foreground">
-            Two native iOS apps in production, plus a working PWA proof of
-            concept — all with AI integration.
+            My own products: two native iOS apps on the App Store, plus a
+            working PWA proof of concept — all with AI integration.
           </p>
         </div>
 

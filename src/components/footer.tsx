@@ -3,8 +3,11 @@ import { LinkedInIcon, UpworkIcon } from "@/components/icons";
 
 export function Footer() {
   return (
-    <footer className="border-t px-6 py-12">
+    <footer id="contact" className="scroll-mt-16 border-t px-6 py-12">
       <div className="mx-auto flex max-w-4xl flex-col items-center gap-4 text-center">
+        <p className="text-sm font-medium">
+          Available for remote C2C contract or full-time roles
+        </p>
         <div className="flex items-center gap-4">
           <a
             href="mailto:curtis@cloud-first-consulting.com"
@@ -33,7 +36,7 @@ export function Footer() {
           </a>
         </div>
         <p className="text-sm text-muted-foreground">
-          &copy; {new Date().getFullYear()} Curtis McMillin. All rights reserved.
+          &copy; {new Date().getFullYear()} Curtis McMillin · CloudFirst Consulting LLC. All rights reserved.
         </p>
       </div>
     </footer>

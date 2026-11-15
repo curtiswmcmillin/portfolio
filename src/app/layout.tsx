@@ -17,25 +17,25 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://cloud-first-consulting.com"),
-  title: "Curtis McMillin — Full-Stack Software Engineer",
+  title: "Curtis McMillin — Senior Full-Stack Software Engineer",
   description:
-    "Freelance software engineer building production applications with Next.js, React, TypeScript, Swift, Supabase, Stripe, and AI integration (Claude, OpenAI). Specializing in native iOS apps and full-stack development.",
+    "Senior full-stack software engineer and architect (.NET, Angular, React, Azure, AWS) with 30+ years of experience and AI integration in production. Clients include NASA, PwC, Bain & Company, and the LPGA. Available for remote C2C or full-time roles.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Curtis McMillin — Full-Stack Software Engineer",
+    title: "Curtis McMillin — Senior Full-Stack Software Engineer",
     description:
-      "Freelance software engineer building production SaaS applications with Next.js, Supabase, Stripe, and AI integration.",
+      "Senior full-stack engineer and architect: .NET, Angular, React, Azure, AWS, and AI integration. Available for remote C2C or full-time roles.",
     url: "https://cloud-first-consulting.com",
     siteName: "Curtis McMillin",
     type: "website",
   },
   twitter: {
     card: "summary",
-    title: "Curtis McMillin — Full-Stack Software Engineer",
+    title: "Curtis McMillin — Senior Full-Stack Software Engineer",
     description:
-      "Freelance software engineer building production SaaS applications with Next.js, Supabase, Stripe, and AI integration.",
+      "Senior full-stack engineer and architect: .NET, Angular, React, Azure, AWS, and AI integration. Available for remote C2C or full-time roles.",
   },
 };
 
@@ -52,7 +52,16 @@ export default function RootLayout({
     >
       <body className="min-h-dvh antialiased">
         <ThemeProvider>
-          <header className="fixed top-0 right-0 z-50 p-4">
+          <header className="fixed top-0 right-0 left-0 z-50 flex items-center justify-end gap-1 p-4 text-sm">
+            <nav
+              aria-label="Sections"
+              className="flex items-center gap-1 rounded-full bg-background/70 px-2 backdrop-blur"
+            >
+              <a href="#about" className="rounded-full px-3 py-1.5 text-muted-foreground transition-colors hover:text-foreground">About</a>
+              <a href="#work" className="rounded-full px-3 py-1.5 text-muted-foreground transition-colors hover:text-foreground">Work</a>
+              <a href="#projects" className="rounded-full px-3 py-1.5 text-muted-foreground transition-colors hover:text-foreground">Products</a>
+              <a href="#contact" className="rounded-full px-3 py-1.5 text-muted-foreground transition-colors hover:text-foreground">Contact</a>
+            </nav>
             <ThemeToggle />
           </header>
           <ScrollObserver />
