@@ -18,17 +18,17 @@ interface CaseStudy {
 
 const caseStudies: CaseStudy[] = [
   {
-    client: "LPGA",
-    title: "Live tournament scoring platform",
-    period: "2018–19 and 2024–26",
+    client: "SiteTraxx",
+    title: "Construction workforce tracking platform",
+    period: "2026–present",
     summary:
-      "Led the ground-up redesign and rebuild of the platform that runs live scoring for about 25 LPGA events a year, from architecture through production.",
+      "Modernizing and extending a construction-site workforce platform, where badge scans at on-site kiosks become clock events, labor hours, and safety and compliance reporting.",
     highlights: [
-      "Live shot-by-shot scoring, entered by walking scorers on handheld devices, flowing to LED leaderboards and television broadcasts including Golf Channel and ESPN",
-      "Loosely coupled, event-driven, cloud-first architecture that makes integration with other systems far easier",
-      "Invited back for a 27-month second engagement after an earlier 2018–19 project building a statistics kiosk for the media",
+      "Designed and shipped a data warehouse with an Azure Functions nightly load, monitoring, and a staged rollout runbook, powering new dashboard tiles and a multi-site dashboard",
+      "Made every report emailable through scheduled subscriptions with branded PDF and HTML output, rolled out site by site and verified with Playwright UAT suites",
+      "Upgraded the stack to .NET 10, Angular 22, and PrimeNG 21, and fixed query timeouts and slow list screens along the way",
     ],
-    stack: [".NET", "Angular", "SQL Server", "AWS"],
+    stack: ["C# / .NET", "Angular", "SQL Server", "Azure Functions", "Playwright"],
   },
   {
     client: "Madison CRES",
@@ -44,15 +44,17 @@ const caseStudies: CaseStudy[] = [
     stack: ["React", "C# / .NET", "SQL Server", "Azure", "Azure AI Foundry"],
   },
   {
-    client: "NASA",
-    title: "Agency-wide document management system",
-    period: "2023",
+    client: "LPGA",
+    title: "Live tournament scoring platform",
+    period: "2018–19 and 2024–26",
     summary:
-      "Full-stack developer on a team of three to five building NASA's document management system for scientific and technical information from the ground up.",
+      "Led the ground-up redesign and rebuild of the platform that runs live scoring for about 25 LPGA events a year, from architecture through production.",
     highlights: [
-      "Delivered across every layer: Angular front end, .NET/C# API, PostgreSQL database, and Elasticsearch search",
+      "Live shot-by-shot scoring, entered by walking scorers on handheld devices, flowing to LED leaderboards and television broadcasts including Golf Channel and ESPN",
+      "Loosely coupled, event-driven, cloud-first architecture that makes integration with other systems far easier",
+      "Invited back for a 27-month second engagement after an earlier 2018–19 project building a statistics kiosk for the media",
     ],
-    stack: ["Angular", ".NET / C#", "PostgreSQL", "Elasticsearch"],
+    stack: [".NET", "Angular", "SQL Server", "AWS"],
   },
 ];
 
